@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "CookNote",
+    "slug": "cooknote",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "cooknote",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "bundleIdentifier": "com.chaimamaatar.cooknote"
+    },
+    "android": {
+      "package": "com.chaimamaatar.cooknote",
+      "permissions": [
+        "android.permission.CAMERA"
+      ],
+      "blockedPermissions": [
+        "android.permission.RECORD_AUDIO"
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#2F7D4F",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      }
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#2F7D4F",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 200
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "CookNote utilise la galerie pour ajouter une photo à tes recettes et à ton carnet.",
+          "cameraPermission": "CookNote utilise la caméra pour photographier tes plats et scanner les QR codes de recettes.",
+          "microphonePermission": false
+        }
+      ],
+      "@react-native-community/datetimepicker"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

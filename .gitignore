@@ -1,0 +1,36 @@
+# dépendances
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# dossiers natifs générés par « expo prebuild »
+/android
+/ios
+
+# builds
+*.apk
+*.aab
+
+# fichiers de clés
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+.env*
+
+# logs et cache
+npm-debug.*
+yarn-error.*
+*.tsbuildinfo
+.metro-health-check*
+.DS_Store
+
+# notes personnelles
+SOUTENANCE.md
